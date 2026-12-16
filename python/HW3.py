@@ -1,0 +1,27 @@
+
+sentence = "Python is an interesting programming language"
+print(f"lenght: {len(sentence)}")
+print(f"first ten symbol: {sentence[:10]}")
+print(f"last ten symbol: {sentence[-10:]}")
+print(sentence.replace("interesting", "powerful"))
+print(sentence.upper())
+print(sentence.lower())
+print()
+
+name = input("Enter your name:")
+surname = input("Enter your surname:")
+age = input("Enter your age:")
+city = input("Enter your city:")
+favorite_language = input("Enter your favorite programming language:")
+hobby = input("Enter your hobby:")
+print()
+
+print("========== MY PROFILE ==========")
+print()
+print(f"Name: {name}, {surname}")
+print(f"Age: {age}")
+print(f"City: {city}")
+print(f"Favorite programming language: {favorite_language}")
+print(f"Hobby: {hobby}")
+print()
+print("=" * 32)
